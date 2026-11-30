@@ -1,0 +1,18 @@
+[project]
+name = "agent-harness"
+version = "0.1.0"
+description = "A minimal agent harness built from scratch: Claude tool loop over MCP, cost tracking, and memory compaction."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic>=0.70",
+    "fastmcp>=2.12",
+    "mcp>=2.0",
+    "python-dotenv>=1.0",
+]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
